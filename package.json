@@ -1,0 +1,7 @@
+{
+  "name": "forge-e2e-types",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "typecheck": "tsc --noEmit" },
+  "devDependencies": { "typescript": "^5.4.0" }
+}
